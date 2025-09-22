@@ -1,0 +1,57 @@
+# ========================
+# Gradle / Kotlin
+# ========================
+.gradle/
+build/
+out/
+*.class
+
+# ========================
+# IntelliJ IDEA
+# ========================
+.idea/
+*.iml
+
+# ========================
+# Visual Studio
+# ========================
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vsp
+*.vspscc
+*.vssscc
+*.dbmdl
+*.bak
+*.backup
+*.ldf
+*.mdf
+*.ndf
+.vs/
+
+# ========================
+# Logs / Temp
+# ========================
+*.log
+*.tmp
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Docker
+# ========================
+.env
+docker-data/
+*.pid
+*.pid.lock
+
+# ========================
+# Test / Reports
+# ========================
+test-output/
+reports/
